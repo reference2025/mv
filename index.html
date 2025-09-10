@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest FlimHub/HD+</title>
+    <style>
+        /* Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background-color: #0f0f1a;
+            color: #ffffff;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            background: linear-gradient(135deg, #6e00ff 0%, #ff00aa 100%);
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .movies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .movie-card {
+            background: #1a1a2e;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .movie-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+        }
+        
+        .movie-poster {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .movie-info {
+            padding: 15px;
+        }
+        
+        .movie-title {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .movie-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            color: #aaaaaa;
+        }
+        
+        .badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #ff4757;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        
+        .section-title {
+            font-size: 1.8rem;
+            margin: 40px 0 20px;
+            position: relative;
+            padding-left: 15px;
+        }
+        
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            height: 80%;
+            width: 5px;
+            background: linear-gradient(to bottom, #6e00ff, #ff00aa);
+            border-radius: 5px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+            background: #1a1a2e;
+            border-radius: 10px;
+        }
+        
+        .countdown {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 1.2rem;
+            color: #ff4757;
+        }
+        
+        @media (max-width: 768px) {
+            .movies-grid {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+            
+            .movie-poster {
+                height: 250px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Live Movie 25 </h1>
+            <p class="tagline">Watch the new releases in HD+ quality</p>
+        </header>
+        <iframe src="https://ad2bitcoin.com/ad.php?ref=Noor25p&width=300" marginwidth="0" marginheight="0" width="300" height="250" scrolling="no" border="0" frameborder="0"></iframe>
+        <div class="countdown">
+            Your <span id="countdown">3</span> Movie Theater 
+        </div>
+        
+        <h2 class="section-title">Trending Now</h2>
+        <div class="movies-grid">
+            <!-- Movie 1 -->
+            <div class="movie-card" onclick="window.open('https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6', '_blank')">
+                <span class="badge">HD</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGNxLdAtBP_wi5E9VLHXkBns3jaSEfWJbsEw&s" alt="Action Movie 2023" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Epic Action Adventure 2025</h3>
+                    <div class="movie-meta">
+                        <span>Action</span>
+                        <span>★ 8.5</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Movie 2 -->
+            <div class="movie-card" onclick="window.open('https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6', '_blank')">
+                <span class="badge">4K</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsXwsEgxdLwqlcunZLMU5E1CR66-du43swJA&s" alt="Sci-Fi Blockbuster" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Galactic Odyssey 2023</h3>
+                    <div class="movie-meta">
+                        <span>Sci-Fi</span>
+                        <span>★ 9.1</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Movie 3 -->
+            <div class="movie-card" onclick="window.open('https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6', '_blank')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwnA5oW91EDog8K45T2zG7TTP-fbCk4ZC4cbB9ostNXjy2jN3IH-7GfiQv&s=10" alt="Romantic Drama" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Forever Yours</h3>
+                    <div class="movie-meta">
+                        <span>Romance</span>
+                        <span>★ 7.8</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Movie 4 -->
+            <div class="movie-card" onclick="window.open('https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6', '_blank')">
+                <span class="badge">NEW</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrSEo6-ADXrONiiDQppRLYKbt7r1xcnnxmT96MTRvvnw_fr4AcPPAFttM&s=10" alt="Horror Thriller" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Midnight Shadows</h3>
+                    <div class="movie-meta">
+                        <span>Horror</span>
+                        <span>★ 6.9</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <h2 class="section-title">New Releases</h2>
+        <div class="movies-grid">
+            <!-- Movie 5 -->
+            <div class="movie-card" onclick="window.open('https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6', '_blank')">
+                <span class="badge">HD</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKlapnHZb8pN40uc4o85aKH53lTtKx3W_axZF4nSBEl8AEUZhiPfNovQ3J&s=10" alt="Superhero Movie" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">The Ultimate Hero</h3>
+                    <div class="movie-meta">
+                        <span>Action</span>
+                        <span>★ 8.7</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Movie 6 -->
+            <div class="movie-card" onclick="window.open('https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6', '_blank')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFP6zKa2G_GK_cdnMl36gYdpVb2xJPInllGx2oySj3IwHbuTaq0V_qnqpK&s=10" alt="Comedy Special" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Laugh Out Loud</h3>
+                    <div class="movie-meta">
+                        <span>Comedy</span>
+                        <span>★ 7.5</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Movie 7 -->
+            <div class="movie-card" onclick="window.open('https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6', '_blank')">
+                <span class="badge">4K</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjBqoFFtMO0Quw7Q-iChHYpb3bziXnDAzKXQ&s" alt="Animated Adventure" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Magic Kingdom</h3>
+                    <div class="movie-meta">
+                        <span>Animation</span>
+                        <span>★ 8.9</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Movie 8 -->
+            <div class="movie-card" onclick="window.open('https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6', '_blank')">
+                <span class="badge">NEW</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZdZWYSSceBl8dMCnRFT-twoPqB350mzgemLm1pF5yWiQ9yNCdJkXBu2If&s=10" alt="Drama Film" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">The Last Goodbye</h3>
+                    <div class="movie-meta">
+                        <span>Drama</span>
+                        <span>★ 8.2</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2025 Latest Movies Hub. All rights reserved.</p>
+            <p>Disclaimer: This site does not host any videos or content.</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Countdown and redirect function
+        let seconds = 3;
+        const countdownElement = document.getElementById('countdown');
+        const countdownInterval = setInterval(function() {
+            seconds--;
+            countdownElement.textContent = seconds;
+            
+            if (seconds <= 0) {
+                clearInterval(countdownInterval);
+                window.location.href = 'https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6';
+            }
+        }, 1000);
+        
+        // Track clicks to prevent redirect if user interacts
+        document.addEventListener('click', function() {
+            clearInterval(countdownInterval);
+            document.querySelector('.countdown').style.display = 'none';
+        });
+        
+        // Make all movie cards clickable (redundant but ensures full coverage)
+        const movieCards = document.querySelectorAll('.movie-card');
+        movieCards.forEach(card => {
+            card.addEventListener('click', function() {
+                window.open('https://www.revenuecpmgate.com/tyq31umg?key=efe18e07caace1a6cf7a1c3803bddac6', '_blank');
+            });
+        });
+    </script>
+</body>
+</html>
